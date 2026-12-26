@@ -1,39 +1,69 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>For My Tamato 💜</title>
+
 <style>
 *{box-sizing:border-box}
+
 body{
- margin:0;min-height:100vh;display:flex;align-items:center;
- justify-content:center;padding:20px;
+ margin:0;
+ min-height:100vh;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ padding:20px;
  font-family:Georgia,serif;
  background:linear-gradient(135deg,#eadcff,#f8eaff,#d9c5ff);
- color:#59436f;text-align:center
+ color:#59436f;
+ text-align:center;
 }
+
 .card{
- background:#ffffffd9;padding:30px 22px;border-radius:25px;
- max-width:430px;width:100%;
- box-shadow:0 10px 35px #8e70b455
+ background:#ffffffd9;
+ padding:30px 22px;
+ border-radius:25px;
+ max-width:430px;
+ width:100%;
+ box-shadow:0 10px 35px #8e70b455;
 }
+
 h1{color:#9464b5}
+
 p{line-height:1.7}
+
 input{
- padding:13px;border:1px solid #c7a5e8;border-radius:12px;
- width:100%;font-size:16px;margin:10px 0
+ padding:13px;
+ border:1px solid #c7a5e8;
+ border-radius:12px;
+ width:100%;
+ font-size:16px;
+ margin:10px 0;
 }
+
 button{
- border:0;border-radius:25px;padding:13px 22px;margin:8px;
- background:#a77acb;color:white;font-size:16px;cursor:pointer
+ border:0;
+ border-radius:25px;
+ padding:13px 22px;
+ margin:8px;
+ background:#a77acb;
+ color:white;
+ font-size:16px;
+ cursor:pointer;
 }
+
 button:hover{background:#8053a8}
+
 .hidden{display:none}
+
 .heart{font-size:35px}
 </style>
 </head>
+
 <body>
 <div class="card">
 
@@ -101,6 +131,39 @@ From your Aloo!! 🥔💜
 <div class="heart">💖✨💖</div>
 <h1>YAYYYYY!!</h1>
 <p>My Tamato said YES! 🥹</p>
+<p>Love you lots! — Your Aloo!!</p>
+</section>
+
+<section id="no" class="hidden">
+<h1>Are you sure? 🥺</h1>
+<p>Aloo ne itni mehnat ki...</p>
+<button onclick="show('proposal')">Let me think again 💜</button>
+</section>
+
+</div>
+
+<script>
+function show(id){
+ document.querySelectorAll("section").forEach(s=>{
+  s.classList.add("hidden");
+ });
+ document.getElementById(id).classList.remove("hidden");
+}
+
+function unlock(){
+ const pass=document.getElementById("password").value;
+
+ if(pass==="Tamato 2012"){
+  show("welcome");
+ }else{
+  document.getElementById("error").innerText=
+  "Wrong password! Try again 💜";
+ }
+}
+</script>
+
+</body>
+</html>
 <p>Love you lots! — Your Aloo!!</p>
 </section>
 
