@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Tamato 💜</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;min-height:100vh;display:flex;align-items:center;
+ justify-content:center;padding:20px;
+ font-family:Georgia,serif;
+ background:linear-gradient(135deg,#eadcff,#f8eaff,#d9c5ff);
+ color:#59436f;text-align:center
+}
+.card{
+ background:#ffffffd9;padding:30px 22px;border-radius:25px;
+ max-width:430px;width:100%;
+ box-shadow:0 10px 35px #8e70b455
+}
+h1{color:#9464b5}
+p{line-height:1.7}
+input{
+ padding:13px;border:1px solid #c7a5e8;border-radius:12px;
+ width:100%;font-size:16px;margin:10px 0
+}
+button{
+ border:0;border-radius:25px;padding:13px 22px;margin:8px;
+ background:#a77acb;color:white;font-size:16px;cursor:pointer
+}
+button:hover{background:#8053a8}
+.hidden{display:none}
+.heart{font-size:35px}
+</style>
+</head>
+<body>
+<div class="card">
+
+<section id="lock">
+<div class="heart">💜</div>
+<h1>Project 2006</h1>
+<p>Ek chhota sa secret hai, Tamato...</p>
+<p>Password enter karo ✨</p>
+<input id="password" placeholder="Secret password">
+<button onclick="unlock()">Unlock 💌</button>
+<p id="error"></p>
+</section>
+
+<section id="welcome" class="hidden">
+<div class="heart">🌷</div>
+<h1>Hey Tamato!</h1>
+<p>From your Aloo!! 🥔</p>
+<p>Maine tumhare liye kuch special banaya hai.</p>
+<button onclick="show('q1')">Let's begin 💜</button>
+</section>
+
+<section id="q1" class="hidden">
+<h1>Question 1 💗</h1>
+<p>Do you like spending time with me?</p>
+<button onclick="show('q2')">Yes, obviously!</button>
+<button onclick="show('q2')">Of course 💜</button>
+</section>
+
+<section id="q2" class="hidden">
+<h1>Question 2 🌸</h1>
+<p>Am I someone special to you?</p>
+<button onclick="show('q3')">Yes!</button>
+<button onclick="show('q3')">Very special 💕</button>
+</section>
+
+<section id="q3" class="hidden">
+<h1>Last Question 🥺</h1>
+<p>Will you stay with me and make beautiful memories?</p>
+<button onclick="show('note')">Yes, Aloo!! 💜</button>
+<button onclick="show('note')">Always!</button>
+</section>
+
+<section id="note" class="hidden">
+<h1>A little message 💌</h1>
+<p>
+Dear Tamato,<br><br>
+Tum meri life ka ek bahut special part ho.
+Tumhari smile mere din ko better bana deti hai.
+Main bas chahta hoon ki hum saath mein
+bahut saari beautiful memories banayein.<br><br>
+From your Aloo!! 🥔💜
+</p>
+<button onclick="show('proposal')">One last thing...</button>
+</section>
+
+<section id="proposal" class="hidden">
+<div class="heart">💍</div>
+<h1>Tamato, will you be mine?</h1>
+<p>Will you make this Aloo the happiest person? 🥺</p>
+<button onclick="show('yes')">YES!! 💜</button>
+<button onclick="show('no')">NO 🙈</button>
+</section>
+
+<section id="yes" class="hidden">
+<div class="heart">💖✨💖</div>
+<h1>YAYYYYY!!</h1>
+<p>My Tamato said YES! 🥹</p>
+<p>Love you lots! — Your Aloo!!</p>
+</section>
+
+<section id="no" class="hidden">
+<h1>Are you sure? 🥺</h1>
+<p>Aloo ne itni mehnat ki...</p>
+<button onclick="show('proposal')">Let me think again 💜</button>
+</section>
+
+</div>
+
+<script>
+function show(id){
+ document.querySelectorAll("section").forEach(s=>s.classList.add("hidden"));
+ document.getElementById(id).classList.remove("hidden");
+}
+function unlock(){
+ const pass=document.getElementById("password").value;
+ if(pass==="2006"){
+  show("welcome");
+ }else{
+  document.getElementById("error").innerText="Wrong password! Try again 💜";
+ }
+}
+</script>
+</body>
+</html>
