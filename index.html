@@ -1,115 +1,4 @@
 
-
-
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Project Tamato 💜</title>
-
-<style>
-*{box-sizing:border-box}
-
-body{
- margin:0;
- min-height:100vh;
- display:flex;
- align-items:center;
- justify-content:center;
- padding:20px;
- font-family:Georgia,serif;
- background:linear-gradient(135deg,#eadcff,#f8eaff,#d9c5ff);
- color:#59436f;
- text-align:center;
-}
-
-.card{
- background:#ffffffdf;
- padding:30px 22px;
- border-radius:25px;
- max-width:430px;
- width:100%;
- box-shadow:0 10px 35px #8e70b455;
-}
-
-h1{color:#9464b5}
-p{line-height:1.7}
-
-input{
- padding:13px;
- border:1px solid #c7a5e8;
- border-radius:12px;
- width:100%;
- font-size:16px;
- margin:10px 0;
-}
-
-button{
- border:0;
- border-radius:25px;
- padding:13px 22px;
- margin:8px;
- background:#a77acb;
- color:white;
- font-size:16px;
- cursor:pointer;
-}
-
-button:hover{background:#8053a8}
-.hidden{display:none}
-.heart{font-size:35px}
-
-/* Final animation */
-.love-scene{
- position:relative;
- height:190px;
- overflow:hidden;
- display:flex;
- justify-content:center;
- align-items:center;
- font-size:48px;
-}
-
-.boy,.girl{
- position:absolute;
- animation-duration:2s;
- animation-fill-mode:forwards;
-}
-
-.boy{left:0;animation-name:boyRun}
-.girl{right:0;animation-name:girlRun}
-
-.hug{
- position:absolute;
- opacity:0;
- font-size:65px;
- animation:hugShow 1s 2s forwards;
-}
-
-.kiss{
- position:absolute;
- opacity:0;
- font-size:35px;
- animation:kissShow 1s 3s forwards;
-}
-
-.hearts{
- position:absolute;
- bottom:5px;
- animation:floatHearts 2s infinite;
-}
-
-@keyframes boyRun{
- to{left:36%;transform:scale(1.1)}
-}
-
-@keyframes girlRun{
- to{right:36%;transform:scale(1.1)}
-}
-
-@keyframes hugShow{
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -119,7 +8,6 @@ button:hover{background:#8053a8}
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
 <div class="card">
 
 <section id="lock">
@@ -186,7 +74,6 @@ From your Aloo!! 🥔💜
 <div class="heart">💖✨💖</div>
 <h1>YAYYYYY!!</h1>
 <p>My Tamato said YES! 🥹</p>
-
 <div class="love-scene">
 <div class="boy">🏃‍♂️</div>
 <div class="girl">🏃‍♀️</div>
@@ -194,7 +81,6 @@ From your Aloo!! 🥔💜
 <div class="kiss">😘</div>
 <div class="hearts">💕 💗 💖 💕</div>
 </div>
-
 <p>One hug, one kiss, and endless memories! 💜</p>
 <p>Love, Your Aloo!! 🥔</p>
 </section>
@@ -217,7 +103,6 @@ function show(id){
 
 function unlock(){
  const pass=document.getElementById("password").value;
-
  if(pass==="Tamato 2012"){
   show("welcome");
  }else{
@@ -226,6 +111,5 @@ function unlock(){
  }
 }
 </script>
-
 </body>
 </html>
