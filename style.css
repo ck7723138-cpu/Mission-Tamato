@@ -1,0 +1,48 @@
+
+.love-scene{
+  position:relative;
+  height:180px;
+  overflow:hidden;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-size:45px;
+}
+.boy,.girl{
+  position:absolute;
+  animation-duration:2s;
+  animation-fill-mode:forwards;
+}
+.boy{left:0;animation-name:boyRun}
+.girl{right:0;animation-name:girlRun}
+.hug{
+  position:absolute;
+  opacity:0;
+  animation:hugShow 1s 2s forwards;
+}
+.kiss{
+  position:absolute;
+  opacity:0;
+  font-size:35px;
+  animation:kissShow 1s 3s forwards;
+}
+.hearts{
+  position:absolute;
+  bottom:5px;
+  animation:floatHearts 2s infinite;
+}
+@keyframes boyRun{
+  to{left:38%;transform:scale(1.1)}
+}
+@keyframes girlRun{
+  to{right:38%;transform:scale(1.1)}
+}
+@keyframes hugShow{
+  to{opacity:1;transform:scale(1.3)}
+}
+@keyframes kissShow{
+  to{opacity:1;transform:translate(30px,-25px) scale(1.2)}
+}
+@keyframes floatHearts{
+  50%{transform:translateY(-15px)}
+}
